@@ -1,0 +1,4 @@
+[
+  { "id": "1", "name": "Test Lamp", "price": 10, "description": "A lamp for tests", "image": "", "category": "Test" },
+  { "id": "2", "name": "Test Chair", "price": 20, "description": "A chair for tests", "image": "", "category": "Test" }
+]
