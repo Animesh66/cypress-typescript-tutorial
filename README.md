@@ -2,7 +2,7 @@
 
 Code for the YouTube series **Cypress with TypeScript** on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh): 20 lectures, from beginner to advanced, with a real demo shop.
 
-This is the branch of **lecture 18: Cypress AI: Studio AI and cy.prompt, write tests in plain English**. It has the project exactly as it is at the end of that lecture. The finished project is in the `main` branch.
+This is the branch of **lecture 19: cypress tap and Cypress AI Skills: let AI agents run and fix your tests**. It has the project exactly as it is at the end of that lecture. The finished project is in the `main` branch.
 
 ## Before you start
 
@@ -15,7 +15,7 @@ This is the branch of **lecture 18: Cypress AI: Studio AI and cy.prompt, write t
 ```bash
 git clone https://github.com/Animesh66/cypress-typescript-tutorial.git
 cd cypress-typescript-tutorial
-git checkout lecture-18-ai-studio-prompt
+git checkout lecture-19-ai-agents
 npm install
 ```
 
