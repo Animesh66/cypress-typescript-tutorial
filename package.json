@@ -6,6 +6,7 @@
   "scripts": {
     "cy:open": "cypress open",
     "cy:run": "cypress run --browser chrome",
+    "cy:parallel": "cypress run --browser chrome --workers 3",
     "cy:component": "cypress run --component --browser chrome",
     "cy:ai": "cypress run --browser chrome --record --expose cloudAi=true --spec cypress/e2e/ai/prompt.cy.ts",
     "cy:test-server": "cypress run --browser chrome --config baseUrl=https://test.my-shop.com",
