@@ -2,7 +2,7 @@
 const describeAi = Cypress.expose('cloudAi') ? describe : describe.skip;
 
 describeAi('Written in plain English', () => {
-  it('adds coffee to the cart', () => {
+  it('puts coffee into the cart', () => {
     cy.prompt([
       'visit /shop',
       'click the "Food" button',
