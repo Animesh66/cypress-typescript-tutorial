@@ -1,0 +1,19 @@
+{
+  "name": "cypress-typescript-tutorial",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run --browser chrome",
+    "typecheck": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "cypress": "^16.7.0",
+    "typescript": "^7.1.2"
+  }
+}
