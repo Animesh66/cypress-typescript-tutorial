@@ -1,10 +1,25 @@
+import { buildUser } from '../../support/utils/user';
+
 describe('Login page', () => {
-  it('refuses a wrong password', () => {
+  beforeEach(() => {
     cy.visit('/login');
-    cy.get('input[type="email"]').type('jane@example.com');
-    cy.get('input[type="password"]').type('wrong-password');
-    cy.get('button[type="submit"]').click();
+  });
+
+  it('refuses a wrong password', () => {
+    cy.getByPlaceholder('you@example.com').type('jane@example.com');
+    cy.getByPlaceholder('Enter your password').type('wrong-password{enter}');
+
     cy.contains('Invalid credentials').should('be.visible');
     cy.url().should('include', '/login');
+  });
+
+  it('accepts a new customer', () => {
+    const user = buildUser();
+    cy.registerByApi(user);
+
+    cy.getByPlaceholder('you@example.com').type(user.email);
+    cy.getByPlaceholder('Enter your password').type(`${user.password}{enter}`);
+
+    cy.getByRole('button', { name: 'Logout' }).should('be.visible');
   });
 });

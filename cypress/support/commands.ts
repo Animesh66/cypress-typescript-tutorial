@@ -1,37 +1,24 @@
-/// <reference types="cypress" />
-// ***********************************************
-// This example commands.ts shows you how to
-// create various custom commands and overwrite
-// existing commands.
-//
-// For more comprehensive examples of custom
-// commands please read more here:
-// https://on.cypress.io/custom-commands
-// ***********************************************
-//
-//
-// -- This is a parent command --
-// Cypress.Commands.add('login', (email, password) => { ... })
-//
-//
-// -- This is a child command --
-// Cypress.Commands.add('drag', { prevSubject: 'element'}, (subject, options) => { ... })
-//
-//
-// -- This is a dual command --
-// Cypress.Commands.add('dismiss', { prevSubject: 'optional'}, (subject, options) => { ... })
-//
-//
-// -- This will overwrite an existing command --
-// Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
-//
-// declare global {
-//   namespace Cypress {
-//     interface Chainable {
-//       login(email: string, password: string): Chainable<void>
-//       drag(subject: string, options?: Partial<TypeOptions>): Chainable<Element>
-//       dismiss(subject: string, options?: Partial<TypeOptions>): Chainable<Element>
-//       visit(originalFn: CommandOriginalFn, url: string, options: Partial<VisitOptions>): Chainable<Element>
-//     }
-//   }
-// }
+import type { User } from './utils/user';
+
+declare global {
+  namespace Cypress {
+    interface Chainable {
+      /** Finds a field by its placeholder text. */
+      getByPlaceholder(text: string): Chainable<JQuery<HTMLElement>>;
+      /** Creates a customer with the API. */
+      registerByApi(user: User): Chainable<void>;
+    }
+  }
+}
+
+Cypress.Commands.addQuery('getByPlaceholder', function (text: string) {
+  const selector = `[placeholder="${text}"]`;
+  const find = cy.now('get', selector) as (subject: unknown) => JQuery<HTMLElement>;
+  return (subject) => find(subject);
+});
+
+Cypress.Commands.add('registerByApi', (user: User) => {
+  cy.request('POST', `${Cypress.expose('apiUrl')}/auth/register`, user)
+    .its('status')
+    .should('eq', 201);
+});
