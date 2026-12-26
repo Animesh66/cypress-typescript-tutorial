@@ -1,6 +1,7 @@
 import { defineConfig } from 'cypress';
 
 export default defineConfig({
+  projectId: '1dkz3u',
   viewportWidth: 1280,
   viewportHeight: 800,
   testTimeout: 60000,

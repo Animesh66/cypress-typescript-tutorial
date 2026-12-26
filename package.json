@@ -7,6 +7,7 @@
     "cy:open": "cypress open",
     "cy:run": "cypress run --browser chrome",
     "cy:component": "cypress run --component --browser chrome",
+    "cy:ai": "cypress run --browser chrome --record --expose cloudAi=true --spec cypress/e2e/ai/prompt.cy.ts",
     "cy:test-server": "cypress run --browser chrome --config baseUrl=https://test.my-shop.com",
     "report": "mochawesome-merge \"reports/*.json\" -o reports/all.json && marge reports/all.json -f index -o reports/html --inline",
     "typecheck": "tsc"
