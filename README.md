@@ -2,7 +2,7 @@
 
 Code for the YouTube series **Cypress with TypeScript** on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh): 20 lectures, from beginner to advanced, with a real demo shop.
 
-This is the branch of **lecture 10: Cypress custom commands and custom queries with TypeScript types**. It has the project exactly as it is at the end of that lecture. The finished project is in the `main` branch.
+This is the branch of **lecture 11: Cypress Page Object Model with TypeScript: a full checkout test**. It has the project exactly as it is at the end of that lecture. The finished project is in the `main` branch.
 
 ## Before you start
 
@@ -15,7 +15,7 @@ This is the branch of **lecture 10: Cypress custom commands and custom queries w
 ```bash
 git clone https://github.com/Animesh66/cypress-typescript-tutorial.git
 cd cypress-typescript-tutorial
-git checkout lecture-10-custom-commands
+git checkout lecture-11-page-objects
 npm install
 ```
 
