@@ -5,9 +5,10 @@
     "module": "ESNext",
     "moduleResolution": "bundler",
     "types": ["cypress", "node"],
+    "jsx": "react-jsx",
     "resolveJsonModule": true,
     "strict": true,
     "noEmit": true
   },
-  "include": ["cypress", "cypress.config.ts"]
+  "include": ["cypress", "src", "cypress.config.ts"]
 }
