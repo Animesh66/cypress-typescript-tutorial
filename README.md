@@ -2,7 +2,7 @@
 
 Code for the YouTube series **Cypress with TypeScript** on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh): 20 lectures, from beginner to advanced, with a real demo shop.
 
-The `main` branch has the finished project from the last lecture. Every lecture also has its own branch, with the project exactly as it is at the end of that lecture.
+This is the branch of **lecture 1**. It has the finished project, so that you can see what we will build.
 
 ## Before you start
 
