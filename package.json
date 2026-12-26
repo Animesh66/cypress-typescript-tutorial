@@ -6,6 +6,7 @@
   "scripts": {
     "cy:open": "cypress open",
     "cy:run": "cypress run --browser chrome",
+    "cy:test-server": "cypress run --browser chrome --config baseUrl=https://test.my-shop.com",
     "typecheck": "tsc"
   },
   "keywords": [],

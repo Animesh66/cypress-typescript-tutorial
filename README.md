@@ -2,7 +2,7 @@
 
 Code for the YouTube series **Cypress with TypeScript** on [Learn with Animesh](https://www.youtube.com/@learn_with_animesh): 20 lectures, from beginner to advanced, with a real demo shop.
 
-This is the branch of **lecture 14: cy.session: log in once and make Cypress tests much faster**. It has the project exactly as it is at the end of that lecture. The finished project is in the `main` branch.
+This is the branch of **lecture 15: Cypress configuration, environments and secrets: cy.env vs Cypress.expose**. It has the project exactly as it is at the end of that lecture. The finished project is in the `main` branch.
 
 ## Before you start
 
@@ -15,7 +15,7 @@ This is the branch of **lecture 14: cy.session: log in once and make Cypress tes
 ```bash
 git clone https://github.com/Animesh66/cypress-typescript-tutorial.git
 cd cypress-typescript-tutorial
-git checkout lecture-14-session
+git checkout lecture-15-configuration
 npm install
 ```
 
