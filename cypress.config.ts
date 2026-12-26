@@ -4,6 +4,9 @@ export default defineConfig({
   viewportWidth: 1280,
   viewportHeight: 800,
   testTimeout: 60000,
+  retries: { runMode: 1, openMode: 0 },
+  reporter: 'mochawesome',
+  reporterOptions: { reportDir: 'reports', overwrite: false, html: false, json: true },
   expose: {
     apiUrl: 'http://localhost:3000/api',
   },
