@@ -1,0 +1,5 @@
+[
+  { "reason": "an unknown user", "email": "nobody@example.com", "password": "Secret@123" },
+  { "reason": "an unknown user in capital letters", "email": "NOBODY@EXAMPLE.COM", "password": "Secret@123" },
+  { "reason": "a wrong password", "email": "jane@example.com", "password": "wrong-one" }
+]
